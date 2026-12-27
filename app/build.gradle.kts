@@ -67,7 +67,7 @@ dependencies {
     implementation("com.jakewharton.retrofit:retrofit2-kotlinx-serialization-converter:1.0.0")
     implementation("com.squareup.retrofit2:retrofit:2.11.0")
     implementation("io.coil-kt:coil-compose:2.6.0")
-    implementation("androidx.paging:paging-compose:3.3.0")
+    implementation("androidx.paging:paging-compose:3.5.3")
     implementation("androidx.paging:paging-runtime-ktx:3.3.0")
     testImplementation("androidx.paging:paging-common-ktx:3.3.0")
     androidTestImplementation("androidx.paging:paging-testing:3.3.0")
